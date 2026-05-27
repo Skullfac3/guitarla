@@ -80,6 +80,16 @@ pnpm run dev
 
 Abre [http://localhost:5173](http://localhost:5173) en tu navegador.
 
+<img width="1266" height="918" alt="image" src="https://github.com/user-attachments/assets/2866217e-c77c-42b7-85c4-77f5696090cd" />
+
+<img width="1321" height="917" alt="image" src="https://github.com/user-attachments/assets/1c1b4314-5eff-423b-b620-5cea47a4cfee" />
+
+<img width="575" height="571" alt="image" src="https://github.com/user-attachments/assets/f6f5f815-0265-4031-9420-62e530e2f59c" />
+
+
+
+
+
 ### Scripts disponibles
 
 ```bash
