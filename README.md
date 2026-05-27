@@ -62,7 +62,7 @@ guitarla/
 
 ### Requisitos previos
 - [Node.js](https://nodejs.org/) versión 18 o superior
-- npm, pnpm o yarn
+- pnpm o yarn
 
 ### Pasos
 
@@ -72,10 +72,10 @@ git clone https://github.com/Skullfac3/guitarla.git
 cd guitarla
 
 # 2. Instala las dependencias
-npm install
+pnpm install
 
 # 3. Inicia el servidor de desarrollo
-npm run dev
+pnpm run dev
 ```
 
 Abre [http://localhost:5173](http://localhost:5173) en tu navegador.
@@ -83,12 +83,12 @@ Abre [http://localhost:5173](http://localhost:5173) en tu navegador.
 ### Scripts disponibles
 
 ```bash
-npm run dev      # Servidor de desarrollo con HMR
-npm run build    # Build de producción (carpeta /dist)
-npm run preview  # Previsualiza el build de producción
-npm run lint     # Análisis estático con ESLint
+pnpm run dev      # Servidor de desarrollo con HMR
+pnpm run build    # Build de producción (carpeta /dist)
+pnpm run preview  # Previsualiza el build de producción
+pnpm run lint     # Análisis estático con ESLint
 ```
-
+Por temas recientes de hackeo de npm, no se recomienda por el momento utilizar npm (dato  por Midudev)
 ---
 
 ## 🧠 Conceptos de React aplicados
